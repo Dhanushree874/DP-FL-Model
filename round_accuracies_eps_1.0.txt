@@ -1,0 +1,16 @@
+Round 0: Accuracy=36.22%
+Round 1: Accuracy=38.92%
+Round 2: Accuracy=38.38%
+Round 3: Accuracy=42.16%
+Round 4: Accuracy=43.24%
+Round 5: Accuracy=48.11%
+Round 6: Accuracy=49.73%
+Round 7: Accuracy=51.89%
+Round 8: Accuracy=50.81%
+Round 9: Accuracy=53.51%
+Round 10: Accuracy=53.51%
+Round 11: Accuracy=55.14%
+Round 12: Accuracy=58.92%
+Round 13: Accuracy=58.92%
+Round 14: Accuracy=61.08%
+Round 15: Accuracy=62.70%
